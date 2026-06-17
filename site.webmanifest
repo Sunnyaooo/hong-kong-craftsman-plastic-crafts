@@ -1,0 +1,20 @@
+{
+  "name": "香港匠心玉雕文化藝術有限公司",
+  "short_name": "匠心工藝",
+  "description": "塑膠工藝品、桌面擺件、衣物掛件、牆飾與禮贈作品。",
+  "icons": [
+    {
+      "src": "assets/site-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/site-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#0f6b4f",
+  "background_color": "#fffdf8",
+  "display": "standalone"
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品目錄｜塑膠工藝品｜香港匠心玉雕文化藝術有限公司</title>
+  <meta name="description" content="香港匠心玉雕文化藝術有限公司作品目錄：塑膠工藝品、桌面擺件、衣物掛件、牆飾、禮贈作品及訂製方向諮詢。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="香港匠心玉雕文化藝術有限公司 首頁"><img src="assets/logo.svg" alt="香港匠心玉雕文化藝術有限公司"></a>
+    <button class="menu-toggle" data-menu-toggle aria-label="開關選單">☰</button>
+    <nav class="main-nav" data-nav>
+      <a href="index.html">首頁</a>
+      <a href="products.html">作品目錄</a>
+      <a href="products.html?filter=desktop">桌面擺件</a>
+      <a href="products.html?filter=charm">衣物掛件</a>
+      <a href="products.html?filter=wall">牆飾</a>
+      <a href="index.html#contact">聯絡我們</a>
+      <a class="nav-pill" href="#enquiry">諮詢清單 <span data-enquiry-count>0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">Catalogue</span>
+      <h1>塑膠工藝品目錄</h1>
+      <p>精選桌面擺件、衣物掛件及牆飾，按用途、場景與禮贈方向整理。可將感興趣的作品加入諮詢清單，用於了解材質、尺寸、交付與訂購安排。</p>
+    </section>
+
+    <section class="catalogue-tools section">
+      <div id="filterBar" class="filter-bar"></div>
+      <div class="search-row">
+        <label class="search-box">
+          <span>搜尋</span>
+          <input id="productSearch" type="search" placeholder="輸入題材，例如 太空人、招財貓、飛鷹、掛件、牆飾">
+        </label>
+        <label class="sort-box">
+          <span>排序</span>
+          <select id="sortSelect">
+            <option value="featured">精選優先</option>
+            <option value="collection">分類排序</option>
+            <option value="name">名稱排序</option>
+          </select>
+        </label>
+      </div>
+      <div id="resultCount" class="result-count"></div>
+    </section>
+
+    <section class="section catalogue-layout">
+      <div id="catalogueGrid" class="product-grid"></div>
+      <aside id="enquiry" class="enquiry-panel">
+        <span class="eyebrow">Enquiry list</span>
+        <h2>諮詢清單</h2>
+        <div id="basketList" class="basket-list"></div>
+        <a id="sendBasket" class="primary full" href="mailto:?subject=塑膠工藝品諮詢">整理諮詢內容</a>
+        <p class="muted small-text">清單會整理成可複製的諮詢內容。作品尺寸、顏色、材質細節及訂購安排以雙方確認為準。</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>香港匠心玉雕文化藝術有限公司</strong><span>HONG KONG CRAFTSMAN JADE CARVING CULTURE ART LIMITED</span></div>
+    <p>登記地址：RM 14, 29/F, HO KING COMM CENTRE, 2-16 FA YUEN STREET, MONG KOK, HONG KONG</p>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
